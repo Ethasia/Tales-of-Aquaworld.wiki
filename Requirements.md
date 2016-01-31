@@ -19,5 +19,18 @@ Experience Points shall be gained from completing quests, discovering places, ce
 Higher Evasion shall allow the character to evade attacks, enemies and dangerous situations better. Certain skills shall require a certain evasion rank to learn. Evasion shall be raisable through leveling up.
 
 ### Xenophily
+Higher Xenophily shall allow the character to enter more places. It shall also allow the character to find more hidden treasure. Certain skills shall require a certain xenophily rank to learn. Xenophily shall be raisable through leveling up.
 
+### Charisma
 
+### Luck
+
+### U
+
+### Strength
+
+### Intelligence
+
+### Vitality
+
+### E
